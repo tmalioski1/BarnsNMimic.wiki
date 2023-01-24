@@ -33,5 +33,5 @@ As a reader I want share my opinion on particular books.
 * Once the user fills out the review form, the review is posted and will render on the book's detail page.  
 
 
-In the interest of time, I will finish the final review story at a later date.  I will be working on the first two only during this Mod.  
+# In the interest of time, I will finish the final review story- which could either be for wishlist or a membership- at a later date.  I will possibly be working on the first two only during this Mod.  
 
