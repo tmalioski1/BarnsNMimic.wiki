@@ -1,7 +1,7 @@
 # BOOKS 
 
 ## User Story:
-As a reader I want a platform to share and purchase books and share my opinions on books with other readers.  
+As a book seller I want a platform to share my books I own the publishing rights to.
 
 ## Acceptance Criteria 
 
@@ -10,3 +10,15 @@ As a reader I want a platform to share and purchase books and share my opinions 
 * Now that they are logged in/ signed up, but user can click a button in the navigation bar in order to create a book.  
 * A modal populates with the information needed for a new book post (price, author, genre, etc.). Once the fields are filled the user can submit to post their book.
 * The user can now see his/her book on the newly-created book details page, or the home page.  
+
+# CARTS 
+
+## User Story:
+As a reader I want a platform to purchase books.  
+
+## Acceptance Criteria 
+
+* A user can click the sign up button on the main page and sign up to make an account, or sign in if they already have an account- this will give the user the option to purchase a book.  
+* A user can click on a book on the main page and go to the book details page. (BONUS: user can also search for a book via title, author, or genre).  Once on the page, if they are signed up/signed in, they can then click another button to begin purchasing the book. If they are not signed up/signed in, clicking this button will take the user to the signup modal.  
+* If they are signed in and they click the button, the user will be redirected to their shopping cart checkout page.  Here they can review the book details, enter their shipping address, and submit their order.  
+* Once they submit their order, a modal will pop up with their order details and a final confirmation button.
