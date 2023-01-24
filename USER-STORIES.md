@@ -17,8 +17,21 @@ As a book seller I want a platform to share my books I own the publishing rights
 As a reader I want a platform to purchase books.  
 
 ## Acceptance Criteria 
-
-* A user can click the sign up button on the main page and sign up to make an account, or sign in if they already have an account- this will give the user the option to purchase a book.  
 * A user can click on a book on the main page and go to the book details page. (BONUS: user can also search for a book via title, author, or genre).  Once on the page, if they are signed up/signed in, they can then click another button to begin purchasing the book. If they are not signed up/signed in, clicking this button will take the user to the signup modal.  
 * If they are signed in and they click the button, the user will be redirected to their shopping cart checkout page.  Here they can review the book details, enter their shipping address, and submit their order.  
 * Once they submit their order, a modal will pop up with their order details and a final confirmation button.
+
+# REVIEWS  
+
+## User Story:
+As a reader I want share my opinion on particular books.  
+
+## Acceptance Criteria 
+
+* A user can click on a book on the main page and go to the book details page. (BONUS: user can also search for a book via title, author, or genre).  Once on the page, if they are signed up/signed in, they can then click another button to begin purchasing the book. If they are not signed up/signed in, clicking this button will take the user to the signup modal.  
+* If they are signed in and they click the button, a modal for reviews will pop up.    
+* Once the user fills out the review form, the review is posted and will render on the book's detail page.  
+
+
+In the interest of time, I will finish the final review story at a later date.  I will be working on the first two only during this Mod.  
+
