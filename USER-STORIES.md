@@ -21,6 +21,7 @@ As a reader I want share my opinion on particular books.
 * A user can click on a book on the main page and go to the book details page. (BONUS: user can also search for a book via title, author, or genre).  
 * If they are signed in and they click the button, a modal for reviews will pop up.    
 * Once the user fills out the review form, the review is posted and will render on the book's detail page.  
+* The user can also click on a button on their published review in order to delete their review if they choose.
 
 # CARTS 
 
