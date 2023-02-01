@@ -5,16 +5,18 @@ READ: view books on the splash page and view details for a particular book on a 
 UPDATE: edit book details 
 DELETE: take the book off the site
 
-2.  Shopping Cart:
+2.  Reviews: 
+CREATE: create a new review 
+READ: view all reviews for a book on the book’s details page
+DELETE: delete review 
+
+
+3.  Shopping Cart:
 CREATE: create a new shopping cart
 READ: view a previously existing shopping cart 
 UPDATE: add or remove items from shopping cart 
 DELETE: delete your shopping cart 
 
-3.  Reviews: 
-CREATE: create a new review 
-READ: view all reviews for a book on the book’s details page
-DELETE: delete review 
 
 4.  Wishlist:
 CREATE: create a new wishlist for books you are interested in
